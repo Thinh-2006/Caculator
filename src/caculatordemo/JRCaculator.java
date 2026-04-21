@@ -215,7 +215,7 @@ radcong.setSelected(true);
 
         txtketqua.setText(String.valueOf(kq));
     } catch (Exception e) {
-        txtketqua.setText("Nhập sai!");
+        txtketqua.setText("Nhập sai!!");
     }
     }//GEN-LAST:event_btngiaiActionPerformed
 
